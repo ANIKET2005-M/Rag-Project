@@ -1,0 +1,5 @@
+{
+  "name": "RegAI Assistant",
+  "description": "A production-grade Retrieval-Augmented Generation (RAG) system for regulatory compliance, providing grounded answers with verifiable source citations from uploaded documents.",
+  "requestFramePermissions": []
+}
